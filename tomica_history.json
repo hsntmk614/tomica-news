@@ -1,14 +1,4 @@
 [
-    "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9UU0ZDZF96dmx1elB2Wld4NDR5N0pLcWMxdzBvcENnUnFLVFY1MW9ReFRwMWtBbW1XS2pydG8tcDZtZ3cxWjh1eU8xT1BKOUFTRkE?oc=5",
-    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5aMGtYRXRGeFc4YnE4ZTJ2TEUxaDhuYktnQzJCdklsNTZmTUQ5V2hid2lUd3otRjRRT2NZYnVObWQ5VEI4VGVUMFVrVVM2UmI2Um9icWFLTzVFdm4zQ1Zyb19SQ3JiNEE?oc=5",
-    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1qU0E0T0hOVjNIN1pqeUprT0tJQk5nQ2VXOFYwTThya3BrUWJqdzFNLWlQWlRqZUZpX0hteVBCU2Q5eW9uQWx1eXdCX1BjQW4tMlpNZjRhNXJuczJPOUduNFh0Q1J6ajA?oc=5",
-    "https://tomicagogo.com/blog-entry-18917.html",
-    "https://tomicagogo.com/blog-entry-18918.html",
-    "https://tomicagogo.com/blog-entry-18919.html",
-    "https://tomicagogo.com/blog-entry-21449.html",
-    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBmZU9LblhjbE9XZ3lFNjVpTFhHREtwQWN2dS01N2ZqSms4T3dsS21kS2hzSmQzbGRuM19NV01zT1FJd1k1TGZidmxHYUlCcnFiR0dJcXVncTQtODN0QmNTZmtWOEJ4TTQ?oc=5",
-    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9tdFJzeDBKME1SN2UxanB1VjlWUkVQajZyX3ZSUnp0V3Rwcm5sSERlVzg5WDRvRjZMcU5Ta3haWWhqcmZtSEc0MW11LUs5N1k0UUExUldaV3JKWlpxeFJuR2R6aEJQaGM?oc=5",
-    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5YTU9LSTZzMTZLOFVxZ1VjeDlvbXBMN2FmbzB6R3FMS0ZVblpBZjFPTzhJV2EtYXQtZ0VMMV9zZy1JaHJCbHd4clIybUxod2xITW1yRWwyZktES1FYMkwtN3lkbmpFeHM?oc=5",
     "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9UdlA0dUU1VGt1c3VWTE4xWXRJSldiUWVORzExclBMOWN3VXpkQzk5WF9WTWoteHRoTFBQYktRSzljNGdSYmRGUnVPVXp2T0dIYTdycmJXLVd6ZFh6Z3hqMWVGQndvcUk?oc=5",
     "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9GaGZ5YXprbGp2LVNuLVlOeUJvc0phNGYtYUNURW8ycWpMbEltZG1ISGlCa1Q1NjJjRC0xdzVfV2hLSjllSGFxdUN2d2tQWG9PNUlVSzU3OXl5WG5KZm01VmgwYzRhdnM?oc=5",
     "https://tomicagogo.com/blog-entry-21426.html",
@@ -398,5 +388,15 @@
     "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5UcC1QcXJPM0cxYmtMaDRqa2RiUkMtWFZMRzdvTlZIX2x1UUtaaEVpVmFJbno4LXd2bG5UYUtkME5QSDVldGZiQ1g3eVlNVWNGZDBqelV3Q0ozN0c3N1BR?oc=5",
     "https://tomicagogo.com/blog-entry-21895.html",
     "https://tomicagogo.com/blog-entry-21864.html",
-    "https://tomicagogo.com/blog-entry-21891.html"
+    "https://tomicagogo.com/blog-entry-21891.html",
+    "https://news.google.com/rss/articles/CBMif0FVX3lxTE1heHdzLTJDczNtQ2E1ZE1YWmRTc0pkN29vUE1ZYWsya3FqNVR1cWhZS28wbFUxaDk5cG93RENsWXk5eGJvTVBZb2dSZHVTdEtxZVNYZ3d3VlZNR1hMbWU5c1JpNGlZek93cllwUHliOVpULXFHZElmT2ZxbDJ5VzQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1oenpIeE1oUUVjRVI1eGZUNnRzSENaRC16SlotbnYtRVhqZWpEcEdYMV9kTmRodm5aSW5z?oc=5",
+    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBfMTA5XzRjSV93TTdaeVNuUHdrT2F1Znc4V2RmNnNIdERPbG9zNjdUS2syck1DVkdnd0dlczh0V01uSDY2cTFMLXhiS184VXg2ZlZoYUhTb2N4d2o3MVYzOVFZcjhMYmM?oc=5",
+    "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4xek1NZUJRam5qRjZYajhtSVJxYkx2RUhneW1tdlhhQ0VWOEF4XzBEVXJhWUdwQTE0OWVWZHl3YmludVFIMzRrOG10QjRSNExjUXc?oc=5",
+    "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBxUkF6T1RqekJzcVRRN2Y2T1ZuUmFkbkJidDMzcnpQN1ZaYzRHYmF2eExvbERsaXJOd05TTnpaRnZMTDBPYVVhaUt5eU1MNmFFLS1MTlpIZXV0bEJIeHZSWnVkR3I?oc=5",
+    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAxcVJOOG41YnVsYkxvMzBoV25JcWw3b3B5MXBGcUF5U0w1eTFQdVE5akVteWtQYjdOUTJuc1pvbTgwbEFfZ3AyM0w1NVpFVlVwLUZFZnJwNzh5YnNMN3RzTmNUWWxaOGs?oc=5",
+    "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBFVEU3emJGOTdlUUtpZEVWYTdBbU5Nbm05TnQyX25SY1hIMUdyc3BqVklzME5HbjhhOWxr?oc=5",
+    "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBELWFndU1kcmhLa1VkTFMyT2NIN3VKR3NYV1loSmFuZjh6cWJWMDd0U09qblY1cmpnTmVoSC1QWWg0OGtaZmtvTWtOM01zQXRJRVZzblFONVZwVzRwZVE?oc=5",
+    "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4weWJHb3c0SGRGcTNjbThCQnVrSGNrem0xQ18zZXM3bW5IcDIzaTV2TnI5M2tCWnhqYlhNM2l5RUd1RlBQc1NwcTl4bkJ4MFlHNi1kUkZKWEQ1Vmd3dUVr?oc=5",
+    "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1zbE0wQ0h4clBFTkV6V0wwU0lWZENJR1FyQWJQRExXMGFfbGhZODduMFNDLVVkZV9iR090UVB6SFo4U2dpczhNcFZSaDFOa1FMb2F3bGwyaW1nNWN4aUY4?oc=5"
 ]
